@@ -1,17 +1,17 @@
 {
-  "version": "1.0.0",
-  "notas": "Primera versión instalable de Whooshy nativo para Windows y Mac.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.0",
+  "version": "1.0.1",
+  "notas": "Animar con IA desde el panel, sin ventanas de consola en Windows y errores claros.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.1",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.0/whooshy-nativo-1.0.0-win-x64-setup.exe",
-      "sha256": "9c4ca99225197b265db0d6b7114369412ebbc5a42cf82143f2885bdb99690d49",
-      "tamano": 175325440
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.1/whooshy-nativo-1.0.1-win-x64-setup.exe",
+      "sha256": "9f6aab5cda348e17f4c816c63c57b64acbafe98383bcc29494ac3095810b04be",
+      "tamano": 175339962
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.0/whooshy-nativo-1.0.0-mac-arm64.dmg",
-      "sha256": "b4ef63cd4c3633e8750e4a567ee24b446696d50ee242000362dac8ce1686f902",
-      "tamano": 81242786
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.1/whooshy-nativo-1.0.1-mac-arm64.dmg",
+      "sha256": "8240c6970eb7c2725390b25223dd34801b9ae09a99bdbdf2c16c8948fbbaadf6",
+      "tamano": 81343495
     }
   }
 }
