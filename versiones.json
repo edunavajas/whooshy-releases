@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "notas": "Ajustes rediseñado, procesos de IA que obedecen al modelo que elijas y Montaje al importar el primer vídeo. Por ahora solo hay instalador para Mac.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.2",
+  "version": "1.0.3",
+  "notas": "En Mac, «Instalar y reiniciar» ya instala sola. Ajustes rediseñado y procesos de IA que obedecen al modelo elegido. Por ahora solo hay instalador para Mac.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.3",
   "descargas": {
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.2/whooshy-nativo-1.0.2-mac-arm64.dmg",
-      "sha256": "a52868b94bc686055d819138ac53ef98b7d345ff8aa9818526ae39b1dc888974",
-      "tamano": 81981119
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.3/whooshy-nativo-1.0.3-mac-arm64.dmg",
+      "sha256": "8660add344377996c3326ddee86d26917c60e261a099ecef21bdc0d733489e94",
+      "tamano": 81494398
     }
   }
 }
