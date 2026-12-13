@@ -1,17 +1,17 @@
 {
-  "version": "1.0.7",
-  "notas": "«Animar aquí» vuelve a colocar el clip aunque ya haya otra animación en ese tramo, y los rechazos dicen su motivo real.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.7",
+  "version": "1.0.8",
+  "notas": "«Preparar el motor» descarga él solo Node (y Chrome si falta), verificados, sin terminal: las animaciones funcionan en Windows desde cero.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.8",
   "descargas": {
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.7/whooshy-nativo-1.0.7-mac-arm64.dmg",
-      "sha256": "67cc8920b4a0d72f8b099f8f9420a56abadcf5ee729480845d4047184dad1aa0",
-      "tamano": 109428907
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.8/whooshy-nativo-1.0.8-mac-arm64.dmg",
+      "sha256": "ed9f9acee8a9723d41c5d06ee4341e192b6f083261c17db919e129dc534bf149",
+      "tamano": 109481478
     },
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.7/whooshy-nativo-1.0.7-win-x64-setup.exe",
-      "sha256": "f1894972efc34ccae50573900da2b5646edad3158ebf23e3437368be57a1a738",
-      "tamano": 255730330
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.8/whooshy-nativo-1.0.8-win-x64-setup.exe",
+      "sha256": "b78effde358601463d9497f11078997c787e51ac4d3bcbb16c0e550c245e897a",
+      "tamano": 255728045
     }
   }
 }
