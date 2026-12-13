@@ -1,17 +1,17 @@
 {
-  "version": "1.0.6",
-  "notas": "«Animar» ya no se queda colgado en el Mac y el render de animaciones usa el Chrome que fija el motor. Ahora también hay instalador de Windows.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.6",
+  "version": "1.0.7",
+  "notas": "«Animar aquí» vuelve a colocar el clip aunque ya haya otra animación en ese tramo, y los rechazos dicen su motivo real.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.7",
   "descargas": {
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.6/whooshy-nativo-1.0.6-mac-arm64.dmg",
-      "sha256": "82b96cf8e67233ab7b7d4b4c9dc31594db664cc671ae96aa1f006733cb1e7989",
-      "tamano": 109274742
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.7/whooshy-nativo-1.0.7-mac-arm64.dmg",
+      "sha256": "67cc8920b4a0d72f8b099f8f9420a56abadcf5ee729480845d4047184dad1aa0",
+      "tamano": 109428907
     },
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.6/whooshy-nativo-1.0.6-win-x64-setup.exe",
-      "sha256": "98eb59c00c609d3c060f5d151c17d574387b68649b91ec25f3ec27b5cbe940e1",
-      "tamano": 255723074
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.7/whooshy-nativo-1.0.7-win-x64-setup.exe",
+      "sha256": "f1894972efc34ccae50573900da2b5646edad3158ebf23e3437368be57a1a738",
+      "tamano": 255730330
     }
   }
 }
