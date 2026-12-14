@@ -1,17 +1,17 @@
 {
-  "version": "1.0.9",
-  "notas": "Sin agente de IA, «Animar aquí» muestra tu encargo y respeta pantalla completa, partida o encima de la cámara.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.9",
+  "version": "1.0.10",
+  "notas": "En Windows la exportación y el visor usan la gráfica sin copias (DX12): menos carga de procesador al exportar.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.10",
   "descargas": {
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.9/whooshy-nativo-1.0.9-mac-arm64.dmg",
-      "sha256": "cdf8092a5869877a48620020bda6d9e6fe17d6f8fe56687b451eadf67f8daf4f",
-      "tamano": 109448573
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.10/whooshy-nativo-1.0.10-mac-arm64.dmg",
+      "sha256": "e522dbcdb1ddbb15679ca12644c7a17d1598da7f4976859c67c51ffae53ebfec",
+      "tamano": 107339874
     },
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.9/whooshy-nativo-1.0.9-win-x64-setup.exe",
-      "sha256": "7be6e5c312f9c2f753d5a40269294e120ae3f94557f0c13bcd64aa9ba476ef4d",
-      "tamano": 255760369
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.10/whooshy-nativo-1.0.10-win-x64-setup.exe",
+      "sha256": "de8138fa019fbd071a12f66577427eeedbc15d63855b46a3e4ea85b0dc6c9c7a",
+      "tamano": 255739987
     }
   }
 }
