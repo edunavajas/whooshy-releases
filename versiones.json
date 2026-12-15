@@ -1,17 +1,17 @@
 {
-  "version": "1.0.11",
-  "notas": "Chat rediseñado como el de Orca: las animaciones se piden como un chat más, selector de modelo en el compositor, micro aparte y modelo de voz en Ajustes (con Cohere Nano), pegar o arrastrar adjuntos, pestañas con título automático y X, editar tu mensaje en su propia burbuja, sin coste ni tokens a la vista y con el logo del agente. Skills renovadas con crear e importar, errores claros, panel de Tareas, gráficos y tramos dentro del chat y un ratón de color por cada chat.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.11",
+  "version": "1.0.12",
+  "notas": "El selector de letra del inspector ahora busca, y la rueda del ratón mueve la línea de tiempo cuando no hay pistas que subir o bajar.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.12",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.11/whooshy-nativo-1.0.11-win-x64-setup.exe",
-      "sha256": "767a4ba821ce0df2eef6abd83c543cc47ca8b42ba8377a80a485f3a0afdb0987",
-      "tamano": 255992073
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.12/whooshy-nativo-1.0.12-win-x64-setup.exe",
+      "sha256": "af2ff3e720509258fec4fa4e01d4f9d82db28b1effe02b870b5264d76b34b0ba",
+      "tamano": 255997399
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.11/whooshy-nativo-1.0.11-mac-arm64.dmg",
-      "sha256": "dad18f192b596bb8684286d95e8298180d65bd0347d8d1075f6b0b20b960d0c5",
-      "tamano": 109796002
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.12/whooshy-nativo-1.0.12-mac-arm64.dmg",
+      "sha256": "ce4683bc485106deb20260c8ffa7582625fc9a221119939c5673afc66b555d14",
+      "tamano": 109808928
     }
   }
 }
