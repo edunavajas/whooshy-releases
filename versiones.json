@@ -1,17 +1,17 @@
 {
-  "version": "1.0.10",
-  "notas": "En Windows la exportación y el visor usan la gráfica sin copias (DX12): menos carga de procesador al exportar.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.10",
+  "version": "1.0.11",
+  "notas": "Chat rediseñado como el de Orca: las animaciones se piden como un chat más, selector de modelo en el compositor, micro aparte y modelo de voz en Ajustes (con Cohere Nano), pegar o arrastrar adjuntos, pestañas con título automático y X, editar tu mensaje en su propia burbuja, sin coste ni tokens a la vista y con el logo del agente. Skills renovadas con crear e importar, errores claros, panel de Tareas, gráficos y tramos dentro del chat y un ratón de color por cada chat.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.11",
   "descargas": {
-    "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.10/whooshy-nativo-1.0.10-mac-arm64.dmg",
-      "sha256": "e522dbcdb1ddbb15679ca12644c7a17d1598da7f4976859c67c51ffae53ebfec",
-      "tamano": 107339874
-    },
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.10/whooshy-nativo-1.0.10-win-x64-setup.exe",
-      "sha256": "de8138fa019fbd071a12f66577427eeedbc15d63855b46a3e4ea85b0dc6c9c7a",
-      "tamano": 255739987
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.11/whooshy-nativo-1.0.11-win-x64-setup.exe",
+      "sha256": "767a4ba821ce0df2eef6abd83c543cc47ca8b42ba8377a80a485f3a0afdb0987",
+      "tamano": 255992073
+    },
+    "mac": {
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.11/whooshy-nativo-1.0.11-mac-arm64.dmg",
+      "sha256": "dad18f192b596bb8684286d95e8298180d65bd0347d8d1075f6b0b20b960d0c5",
+      "tamano": 109796002
     }
   }
 }
