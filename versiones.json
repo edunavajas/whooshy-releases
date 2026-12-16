@@ -1,17 +1,17 @@
 {
-  "version": "1.0.13",
-  "notas": "La nueva «Sincronizar con audio externo» pone la grabación del micro cortada y cuadrada bajo cada trozo de cámara, aunque hayas cortado.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.13",
+  "version": "1.0.14",
+  "notas": "Al importar el audio del micro, Whooshy detecta solo que es el de la cámara y con un clic lo sincroniza bajo cada trozo.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.14",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.13/whooshy-nativo-1.0.13-win-x64-setup.exe",
-      "sha256": "51dd5d2b03dc84fa931cf7515ba31ea336064d39e8170f1106e11ffbcb60d1f2",
-      "tamano": 256062663
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.14/whooshy-nativo-1.0.14-win-x64-setup.exe",
+      "sha256": "5b5ad7dfa49e5c0371e5c37408a906b959131c637bb86ad0783dbf793c2d1fba",
+      "tamano": 255903125
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.13/whooshy-nativo-1.0.13-mac-arm64.dmg",
-      "sha256": "ab2880cac002520f78bd2e5cb0ebbcd07ae772585430b1986e252e39f046845a",
-      "tamano": 108986985
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.14/whooshy-nativo-1.0.14-mac-arm64.dmg",
+      "sha256": "ecd5d17a069abcd0e224a3c41e62a2b57dceebadb2c9571860a761729c1bf785",
+      "tamano": 109825445
     }
   }
 }
