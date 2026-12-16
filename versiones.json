@@ -1,17 +1,17 @@
 {
-  "version": "1.0.16",
-  "notas": "Las animaciones ya no hacen fallar la exportación: el tope de 30 minutos ahora crece con el trabajo y se dibuja con varios Chrome a la vez.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.16",
+  "version": "1.0.17",
+  "notas": "Reproductor más fino: arrastrar el cabezal hacia atrás y los cambios de velocidad ya no dan saltos. En Mac, el aviso de exportación ya no abre el Editor de Scripts.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.17",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.16/whooshy-nativo-1.0.16-win-x64-setup.exe",
-      "sha256": "be0d7c58ad132d39f66bd252de5b4dc9f0e30a4878b2c7fb133904ff143bf3c4",
-      "tamano": 255927583
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.17/whooshy-nativo-1.0.17-win-x64-setup.exe",
+      "sha256": "edaa25aa00f916521637188ea4c73a75d833a7e6b5966eda60fed3ce9dd360f1",
+      "tamano": 255913231
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.16/whooshy-nativo-1.0.16-mac-arm64.dmg",
-      "sha256": "89730f630726a7737115dd4b1bd323c018b8c8fcaa14c79aa12c02c52cf2c24c",
-      "tamano": 110610643
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.17/whooshy-nativo-1.0.17-mac-arm64.dmg",
+      "sha256": "2ae10c44df8992ef55405f6ff0c53ff527b4d9d2e99c1010ee59d7f147cf485e",
+      "tamano": 109983431
     }
   }
 }
