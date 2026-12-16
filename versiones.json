@@ -1,17 +1,17 @@
 {
-  "version": "1.0.12",
-  "notas": "El selector de letra del inspector ahora busca, y la rueda del ratón mueve la línea de tiempo cuando no hay pistas que subir o bajar.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.12",
+  "version": "1.0.13",
+  "notas": "La nueva «Sincronizar con audio externo» pone la grabación del micro cortada y cuadrada bajo cada trozo de cámara, aunque hayas cortado.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.13",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.12/whooshy-nativo-1.0.12-win-x64-setup.exe",
-      "sha256": "af2ff3e720509258fec4fa4e01d4f9d82db28b1effe02b870b5264d76b34b0ba",
-      "tamano": 255997399
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.13/whooshy-nativo-1.0.13-win-x64-setup.exe",
+      "sha256": "51dd5d2b03dc84fa931cf7515ba31ea336064d39e8170f1106e11ffbcb60d1f2",
+      "tamano": 256062663
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.12/whooshy-nativo-1.0.12-mac-arm64.dmg",
-      "sha256": "ce4683bc485106deb20260c8ffa7582625fc9a221119939c5673afc66b555d14",
-      "tamano": 109808928
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.13/whooshy-nativo-1.0.13-mac-arm64.dmg",
+      "sha256": "ab2880cac002520f78bd2e5cb0ebbcd07ae772585430b1986e252e39f046845a",
+      "tamano": 108986985
     }
   }
 }
