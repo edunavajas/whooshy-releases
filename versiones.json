@@ -7,6 +7,11 @@
       "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.16/whooshy-nativo-1.0.16-win-x64-setup.exe",
       "sha256": "be0d7c58ad132d39f66bd252de5b4dc9f0e30a4878b2c7fb133904ff143bf3c4",
       "tamano": 255927583
+    },
+    "mac": {
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.16/whooshy-nativo-1.0.16-mac-arm64.dmg",
+      "sha256": "89730f630726a7737115dd4b1bd323c018b8c8fcaa14c79aa12c02c52cf2c24c",
+      "tamano": 110610643
     }
   }
 }
