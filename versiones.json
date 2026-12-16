@@ -1,17 +1,12 @@
 {
-  "version": "1.0.15",
-  "notas": "Los nombres de los clips ya no salen con letras rotas en la línea de tiempo.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.15",
+  "version": "1.0.16",
+  "notas": "Las animaciones ya no hacen fallar la exportación: el tope de 30 minutos ahora crece con el trabajo y se dibuja con varios Chrome a la vez.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.16",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.15/whooshy-nativo-1.0.15-win-x64-setup.exe",
-      "sha256": "475ee18dfdecfd022ff6a75e5d9fc9de81c25fc097075b780fc3adf938d5cc5e",
-      "tamano": 255889362
-    },
-    "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.15/whooshy-nativo-1.0.15-mac-arm64.dmg",
-      "sha256": "bc4d248b0f058724db335eb56d17dff6f6abbc27cae9a14eb8046a36fb21388f",
-      "tamano": 110132612
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.16/whooshy-nativo-1.0.16-win-x64-setup.exe",
+      "sha256": "be0d7c58ad132d39f66bd252de5b4dc9f0e30a4878b2c7fb133904ff143bf3c4",
+      "tamano": 255927583
     }
   }
 }
