@@ -1,17 +1,17 @@
 {
-  "version": "1.0.14",
-  "notas": "Al importar el audio del micro, Whooshy detecta solo que es el de la cámara y con un clic lo sincroniza bajo cada trozo.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.14",
+  "version": "1.0.15",
+  "notas": "Los nombres de los clips ya no salen con letras rotas en la línea de tiempo.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.15",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.14/whooshy-nativo-1.0.14-win-x64-setup.exe",
-      "sha256": "5b5ad7dfa49e5c0371e5c37408a906b959131c637bb86ad0783dbf793c2d1fba",
-      "tamano": 255903125
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.15/whooshy-nativo-1.0.15-win-x64-setup.exe",
+      "sha256": "475ee18dfdecfd022ff6a75e5d9fc9de81c25fc097075b780fc3adf938d5cc5e",
+      "tamano": 255889362
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.14/whooshy-nativo-1.0.14-mac-arm64.dmg",
-      "sha256": "ecd5d17a069abcd0e224a3c41e62a2b57dceebadb2c9571860a761729c1bf785",
-      "tamano": 109825445
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.15/whooshy-nativo-1.0.15-mac-arm64.dmg",
+      "sha256": "bc4d248b0f058724db335eb56d17dff6f6abbc27cae9a14eb8046a36fb21388f",
+      "tamano": 110132612
     }
   }
 }
