@@ -1,17 +1,17 @@
 {
-  "version": "1.0.19",
-  "notas": "Cortar es más directo: silencios sin preguntar, ritmo a tu gusto y una revisión más fiable.\n\n- Cortar es más directo: los silencios se cortan sin preguntarte (Ctrl+Z lo deshace) y eliges el ritmo (Natural, Ágil o Rápido; Ágil por defecto) para dejar los cortes más o menos apretados.\n- Ya no marca como error las frases que dices con otras palabras que las del guion: el guion es solo una guía.\n- El número de cortes por revisar cuadra con la lista, y puedes aceptar de golpe todas las tomas dudosas.\n- «Volver a cortar» trabaja sobre tu montaje actual, no desde los crudos.\n- El panel Corte es más claro y la línea de tiempo va fluida aunque haya muchas marcas.\n- El motor local conserva las palabras cortadas y los tartamudeos, así que detecta más repeticiones. Las grabaciones ya transcritas hay que volver a transcribirlas para notarlo.\n\nInstaladores sin firmar (Mac Apple Silicon y Windows).",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.19",
+  "version": "1.0.20",
+  "notas": "Windows: se acabó el aviso de error al cambiar de herramienta con atajos.\n\n- En Windows ya no suena el aviso de error al cambiar de herramienta con la C y la V (ni con otros atajos) cuando la ventana se quedaba sin foco del teclado.\n\nInstaladores sin firmar (Mac Apple Silicon y Windows).",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.20",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.19/whooshy-nativo-1.0.19-win-x64-setup.exe",
-      "sha256": "a156e527291043910a69b1fae6237d251cdaf3dfc1cbd46e12f7ad57d3fecfa4",
-      "tamano": 256030646
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-win-x64-setup.exe",
+      "sha256": "2d85346d3a24f03f778a42858ebd9042c5c86e019b92d961051f8703b6127759",
+      "tamano": 256025481
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.19/whooshy-nativo-1.0.19-mac-arm64.dmg",
-      "sha256": "e4a7c70f41d49184488e63839d3e75baf0c4acacac5ee4c6ebdc51ae5fa60174",
-      "tamano": 110485044
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-mac-arm64.dmg",
+      "sha256": "4f645de20edad00675d6485c211e5d65a3a57afdb4cae2fe455ecea6e2d603aa",
+      "tamano": 109922788
     }
   }
 }
