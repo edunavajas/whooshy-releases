@@ -1,17 +1,17 @@
 {
-  "version": "1.0.17",
-  "notas": "Reproductor más fino: arrastrar el cabezal hacia atrás y los cambios de velocidad ya no dan saltos. En Mac, el aviso de exportación ya no abre el Editor de Scripts.",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.17",
+  "version": "1.0.18",
+  "notas": "Vista previa nítida, «Crear proyecto» con memoria y muchas más equivocaciones detectadas al cortar.\n\n- La vista previa ya no se queda pixelada: la calidad automática vuelve a la máxima sin pausar.\n- «Crear proyecto» recuerda la última carpeta que usaste.\n- El aviso para sincronizar el micro con la cámara se queda visible hasta que lo uses o lo cierres, y espera a que termine el corte si estás cortando.\n- Detecta muchas más equivocaciones al cortar: falsos arranques, frases a medias que repites, claquetas («3, 2, 1, acción»), tartamudeos y bloques rehechos. En una grabación real pasa de 21 a 34 de 43 sin cortar frases buenas.",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.18",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.17/whooshy-nativo-1.0.17-win-x64-setup.exe",
-      "sha256": "edaa25aa00f916521637188ea4c73a75d833a7e6b5966eda60fed3ce9dd360f1",
-      "tamano": 255913231
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.18/whooshy-nativo-1.0.18-win-x64-setup.exe",
+      "sha256": "09d862629445e95bc5c5c99b8a8b471755c4e430471e14288ce6d6e56fae8735",
+      "tamano": 256077512
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.17/whooshy-nativo-1.0.17-mac-arm64.dmg",
-      "sha256": "2ae10c44df8992ef55405f6ff0c53ff527b4d9d2e99c1010ee59d7f147cf485e",
-      "tamano": 109983431
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.18/whooshy-nativo-1.0.18-mac-arm64.dmg",
+      "sha256": "0bb0f72cf51e0841f4812fddbae21b4a655a319cbd16fa16c80bc7b4132b0166",
+      "tamano": 110799272
     }
   }
 }
