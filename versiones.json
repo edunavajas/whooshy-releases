@@ -1,6 +1,6 @@
 {
   "version": "1.0.20",
-  "notas": "Windows: se acabó el aviso de error al cambiar de herramienta con atajos.\n\n- En Windows ya no suena el aviso de error al cambiar de herramienta con la C y la V (ni con otros atajos) cuando la ventana se quedaba sin foco del teclado.\n\nInstaladores sin firmar (Mac Apple Silicon y Windows).",
+  "notas": "Windows: se acabó el aviso de error al cambiar de herramienta con atajos.\n\n- En Windows ya no suena el aviso de error al cambiar de herramienta con la C y la V (ni con otros atajos) cuando la ventana se quedaba sin foco del teclado.\n\nInstaladores sin firmar (Mac Apple Silicon, Windows y Linux x64 en AppImage).",
   "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.20",
   "descargas": {
     "windows": {
@@ -12,6 +12,11 @@
       "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-mac-arm64.dmg",
       "sha256": "4f645de20edad00675d6485c211e5d65a3a57afdb4cae2fe455ecea6e2d603aa",
       "tamano": 109922788
+    },
+    "linux": {
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-linux-x64.AppImage",
+      "sha256": "5a9f95f84a4ccd4626042ca2a5c94a403801cbcdb59836d457c1256d442cbab1",
+      "tamano": 255130104
     }
   }
 }
