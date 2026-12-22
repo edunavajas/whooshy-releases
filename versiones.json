@@ -1,22 +1,22 @@
 {
-  "version": "1.0.24",
-  "notas": "Las animaciones de Estudio 3D ya vienen con Whooshy, para todo el mundo.\n\n- «Estudio 3D · Revelado de herramienta»: el logo de una herramienta entra volando en 3D y saca su nombre. Trae 47 logos (Claude, ChatGPT, Gemini, Higgsfield, n8n…) y también vale tu propio SVG.\n- «Estudio 3D · Titular cinético»: un título en 3D que la cámara atraviesa, con el número del capítulo. Para abrir secciones.\n- Están en la galería de animaciones, en «Escenas y pantallas». No hay que instalar ni aprobar nada. Puedes cambiar textos, colores, fondo y duración.\n- Son para vídeo horizontal. Con tarjeta gráfica se ven a máxima calidad; sin ella, Whooshy baja la calidad sola y tardan más en dibujarse.\n\nInstaladores sin firmar (Mac Apple Silicon, Windows y Linux x64 en AppImage).",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.24",
+  "version": "1.0.25",
+  "notas": "Las animaciones van siempre por encima del vídeo y ya no tienen límite de tamaño.\n\n- Al poner una animación, como la de suscribirse, Whooshy la coloca encima de todo. Antes podía quedar en una pista tapada por el vídeo o en un grupo oculto, y no se veía.\n- Lo mismo cuando la pides por el chat o con «Animar aquí»: si la pista está tapada, ocupada u oculta, sube sola a una libre.\n- Se acabó el error «el paquete pasa de 2000 ficheros o de 64 MB»: las animaciones que haces con la IA pueden llevar todas las imágenes que quieras. Whooshy contaba como parte de la animación las capturas que hace para revisarla.\n- Los proyectos ocupan menos: esas capturas ya no se guardan con cada versión de la animación.\n- Mientras una animación se está dibujando, su clip lo dice en la línea de tiempo: «Haciéndose…». Y si no se pudo dibujar, también avisa.\n\nInstaladores sin firmar (Mac Apple Silicon, Windows y Linux x64 en AppImage).",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.25",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.24/whooshy-nativo-1.0.24-win-x64-setup.exe",
-      "sha256": "3f209be8782637e70532f8ab120629842d545b86bcb998dd100ff6d5f46acef8",
-      "tamano": 256505475
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.25/whooshy-nativo-1.0.25-win-x64-setup.exe",
+      "sha256": "180a706739f0c483fe159d049615447ea487b80f5753316e90d456781f2efdfc",
+      "tamano": 256522030
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.24/whooshy-nativo-1.0.24-mac-arm64.dmg",
-      "sha256": "9a0b9db449ca29ef13936d08d6959e9a31ad487d50439b40eb021b632168f0e3",
-      "tamano": 112925897
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.25/whooshy-nativo-1.0.25-mac-arm64.dmg",
+      "sha256": "49818cd3a9b422b89719651fe194ad87892f12b1df1fbda4a9f4d2e2f8fe29c6",
+      "tamano": 111766413
     },
     "linux": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.24/whooshy-nativo-1.0.24-linux-x64.AppImage",
-      "sha256": "c23faed8cf9c49015b47df0435c9faf783dede6a37a7e2a226be314eab8e6ceb",
-      "tamano": 255539704
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.25/whooshy-nativo-1.0.25-linux-x64.AppImage",
+      "sha256": "f5c847109e8815dfaa5a4df2e6d051fb3d25b9a728dd8f7df2e03324a5623d80",
+      "tamano": 255588856
     }
   }
 }
