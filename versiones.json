@@ -1,22 +1,22 @@
 {
-  "version": "1.0.20",
-  "notas": "Windows: se acabó el aviso de error al cambiar de herramienta con atajos.\n\n- En Windows ya no suena el aviso de error al cambiar de herramienta con la C y la V (ni con otros atajos) cuando la ventana se quedaba sin foco del teclado.\n\nInstaladores sin firmar (Mac Apple Silicon, Windows y Linux x64 en AppImage).",
-  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.20",
+  "version": "1.0.22",
+  "notas": "Más fluido en equipos modestos: voz limpia tras los cortes y animaciones que no pisan lo que ya tienes.\n\n- Los subtítulos y animaciones nuevos se ponen en una pista libre, por encima, en vez de taparse con los que ya había.\n- Al reproducir después de cortar, la voz ya no debería sonar «como en un túnel» mientras el equipo está ocupado.\n- En Windows, si el motor de transcripción se cierra a medias, Whooshy lo reintenta solo en vez de darte un error que no era.\n- Las animaciones y la transcripción se adaptan a tu procesador y a tu memoria, y dejan sitio al editor para que no se atasque.\n- Ya no se amontonan varios cursores de la IA en la línea de tiempo.\n- Los vídeos 4:2:2 y 4:4:4 (ProRes, HEVC de cámara) se ven y se exportan bien.\n- El corte de silencios ya no se come trozos de voz en las pausas muy cortas.\n\nInstaladores sin firmar (Mac Apple Silicon, Windows y Linux x64 en AppImage).",
+  "pagina": "https://github.com/edunavajas/whooshy-releases/releases/tag/v1.0.22",
   "descargas": {
     "windows": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-win-x64-setup.exe",
-      "sha256": "2d85346d3a24f03f778a42858ebd9042c5c86e019b92d961051f8703b6127759",
-      "tamano": 256025481
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.22/whooshy-nativo-1.0.22-win-x64-setup.exe",
+      "sha256": "636877e1b519933c2ad3933ebd247c145ff8e255a2df516cd5317a4a6d8655cd",
+      "tamano": 256130934
     },
     "mac": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-mac-arm64.dmg",
-      "sha256": "4f645de20edad00675d6485c211e5d65a3a57afdb4cae2fe455ecea6e2d603aa",
-      "tamano": 109922788
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.22/whooshy-nativo-1.0.22-mac-arm64.dmg",
+      "sha256": "91d77381f7b30069cbb012f4ffe4b9fb3c820d32db492932ffbf695dc455b7fa",
+      "tamano": 110235069
     },
     "linux": {
-      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.20/whooshy-nativo-1.0.20-linux-x64.AppImage",
-      "sha256": "5a9f95f84a4ccd4626042ca2a5c94a403801cbcdb59836d457c1256d442cbab1",
-      "tamano": 255130104
+      "url": "https://github.com/edunavajas/whooshy-releases/releases/download/v1.0.22/whooshy-nativo-1.0.22-linux-x64.AppImage",
+      "sha256": "69117671d1816b1cb4ea930082e9f3bc6bb32942acb12fc9818922d120c1622c",
+      "tamano": 255195640
     }
   }
 }
